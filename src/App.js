@@ -56,7 +56,7 @@ function Todos({ onLogout }) {
           })}
         </ul>
       </section>
-      <footer className="footer" style={{ textAlign: "center" }}>
+      <footer style={{ textAlign: "center", color: "#777", padding: "12px 15px", borderTop: "1px solid #e6e6e6" }}>
         <span>Hello {getUsername()} · </span>
         <button type="button" onClick={onLogout} style={{ border: "none", background: "none", color: "#777", cursor: "pointer", textDecoration: "underline" }}>
           Log out
